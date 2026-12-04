@@ -4,7 +4,7 @@ Contact Information:
 
 Address: ***
 
-Email: ***
+Email: toh26002@uconn.edu
 
 Phone number: ***
 
