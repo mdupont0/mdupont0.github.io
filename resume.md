@@ -1,6 +1,6 @@
 # Matt Dupont
 
-# Contact Information:
+# Contact Information
 
 Address: ***
 
