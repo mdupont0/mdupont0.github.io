@@ -73,6 +73,15 @@ Land Surveyor
 
 **Student** 
 
+PROFESSIONAL SKILLS
+
+* Data Mapping
+* GIS Application
+* Writing
+* Microsoft Office
+* Interpersonal Skills
+
 [University 1]:https://go.okstate.edu/
 [University 2]: https://www.southernct.edu/
 [def]: resume_0.jpg
+
