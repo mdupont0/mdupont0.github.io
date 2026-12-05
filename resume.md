@@ -1,6 +1,6 @@
 # Matt Dupont
 
-Contact Information:
+# Contact Information:
 
 Address: ***
 
@@ -27,7 +27,7 @@ Other job tasks included field work such as collecting GPS coordinates of equipm
 the field and a storm duty role of wire guard.
 
  
-WORK EXPERIENCE
+# WORK EXPERIENCE
 
 **CT Civil Group, LLC**                                            Apr. 2025 – Nov. 2025
 Land Surveyor 
@@ -73,7 +73,7 @@ Land Surveyor
 
 **Student** 
 
-PROFESSIONAL SKILLS
+# PROFESSIONAL SKILLS
 
 * Data Mapping
 * GIS Application
